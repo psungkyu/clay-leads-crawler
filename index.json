@@ -1,0 +1,13 @@
+{
+  "skillset_name": "clay-leads-crawler",
+  "display_name": "Clay Leads Crawler",
+  "description": "Crawl potential leads from Clay, filter by business criteria, and upload to Google Drive per customer.",
+  "skills": [
+    {
+      "name": "clay-leads-crawler",
+      "description": "Find potential companies on Clay using given criteria, exclude prior employees, export as CSV, and upload to Google Drive.",
+      "path": "SKILL.md"
+    }
+  ],
+  "agents": []
+}
